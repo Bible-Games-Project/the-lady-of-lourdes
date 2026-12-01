@@ -1,0 +1,666 @@
+{
+  "crawledAt": "2026-12-01T11:55:31.445Z",
+  "origin": "https://www.biblegamesproject.com",
+  "notes": [
+    "Old URLs /game-2-the-lost-sheep and /game-3-true-christ still appear in search results but return 404: redirect them.",
+    "No robots.txt or sitemap.xml is served."
+  ],
+  "pages": [
+    {
+      "path": "/",
+      "status": 200,
+      "title": "Bible Games",
+      "metaDescription": null,
+      "ogDescription": "We are Pau Sabé and Joan Sabé, Christian indie developers creating interactive Bible-based video games that bring the Bible to life through gameplay. Our mission is to help players explore Scripture through engaging Christian games designed for learning, reflection, and entertainment.",
+      "canonical": null,
+      "headings": [
+        "H1: Christian Games",
+        "H1: | Church Games |",
+        "H1: Interactive Bible-based video games for kids, families, churches, and youth groups."
+      ],
+      "internalLinks": [
+        "/christian-games-church-games",
+        "/bible-games-for-kids",
+        "/youth-group-games",
+        "/bible-games-for-adults",
+        "/sunday-school-games",
+        "/shop",
+        "/church-christian-game-development",
+        "/didactic-jesus",
+        "/the-lost-sheep",
+        "/bible-unlocked",
+        "/bible-trivia-run"
+      ],
+      "externalLinks": [
+        {
+          "url": "https://store.steampowered.com/app/4102420/Exodus_Survivors/",
+          "text": "COMMING SOON"
+        },
+        {
+          "url": "https://store.steampowered.com/app/4244150/True_Christ/",
+          "text": "ADD TO YOUR WISHLIST"
+        },
+        {
+          "url": "https://www.paypal.com/donate?campaign_id=5MYZAE9BRQXQ2",
+          "text": ""
+        },
+        {
+          "url": "https://www.tiktok.com/@biblegamesproject",
+          "text": ""
+        },
+        {
+          "url": "https://www.instagram.com/biblegamesproject/",
+          "text": ""
+        },
+        {
+          "url": "https://www.youtube.com/channel/UC94lXC7vzvH2PCBMNqEPITg",
+          "text": ""
+        },
+        {
+          "url": "https://www.patreon.com/c/biblegamesproject/membership",
+          "text": ""
+        },
+        {
+          "url": "https://discord.gg/fY465r2kDx",
+          "text": ""
+        },
+        {
+          "url": "https://www.google.com/policies/technologies/cookies/",
+          "text": "Cookie Policy"
+        }
+      ],
+      "images": 20,
+      "imagesWithoutAlt": 15,
+      "words": 223
+    },
+    {
+      "path": "/christian-games-church-games",
+      "status": 200,
+      "title": "Bible Games",
+      "metaDescription": null,
+      "ogDescription": "We are Pau Sabé and Joan Sabé, Christian indie developers creating interactive Bible-based video games that bring the Bible to life through gameplay. Our mission is to help players explore Scripture through engaging Christian games designed for learning, reflection, and entertainment.",
+      "canonical": null,
+      "headings": [
+        "H1: Christian Games",
+        "H1: | Church Games |",
+        "H1: Interactive Bible-based video games for kids, families, churches, and youth groups."
+      ],
+      "internalLinks": [
+        "/christian-games-church-games",
+        "/bible-games-for-kids",
+        "/youth-group-games",
+        "/bible-games-for-adults",
+        "/sunday-school-games",
+        "/shop",
+        "/church-christian-game-development",
+        "/didactic-jesus",
+        "/the-lost-sheep",
+        "/bible-unlocked",
+        "/bible-trivia-run"
+      ],
+      "externalLinks": [
+        {
+          "url": "https://store.steampowered.com/app/4102420/Exodus_Survivors/",
+          "text": "COMMING SOON"
+        },
+        {
+          "url": "https://store.steampowered.com/app/4244150/True_Christ/",
+          "text": "ADD TO YOUR WISHLIST"
+        },
+        {
+          "url": "https://www.paypal.com/donate?campaign_id=5MYZAE9BRQXQ2",
+          "text": ""
+        },
+        {
+          "url": "https://www.tiktok.com/@biblegamesproject",
+          "text": ""
+        },
+        {
+          "url": "https://www.instagram.com/biblegamesproject/",
+          "text": ""
+        },
+        {
+          "url": "https://www.youtube.com/channel/UC94lXC7vzvH2PCBMNqEPITg",
+          "text": ""
+        },
+        {
+          "url": "https://www.patreon.com/c/biblegamesproject/membership",
+          "text": ""
+        },
+        {
+          "url": "https://discord.gg/fY465r2kDx",
+          "text": ""
+        },
+        {
+          "url": "https://www.google.com/policies/technologies/cookies/",
+          "text": "Cookie Policy"
+        }
+      ],
+      "images": 20,
+      "imagesWithoutAlt": 15,
+      "words": 223
+    },
+    {
+      "path": "/bible-games-for-kids",
+      "status": 200,
+      "title": "Bible Games - Bible Games for Kids",
+      "metaDescription": null,
+      "ogDescription": "Safe Bible Games for Kids We create \"Bibledoo\", free Christian Bible video games suitable for kids, focusing on fun, safe, and educational experiences inspired by Scripture. Our goal is to help children learn Bible stories through interactive gameplay, exploration, and storytelling. It features a",
+      "canonical": null,
+      "headings": [
+        "H1: Bible Games for Kids",
+        "H2: | Christian Games for Children |",
+        "H3: Interactive Christian Bible games designed for kids, families, and Sunday School learning.",
+        "H2: Safe Bible Games for Kids",
+        "H2: FEATURED GAMES (SOLO KIDS-SAFE)"
+      ],
+      "internalLinks": [
+        "/christian-games-church-games",
+        "/bible-games-for-kids",
+        "/youth-group-games",
+        "/bible-games-for-adults",
+        "/sunday-school-games",
+        "/shop",
+        "/"
+      ],
+      "externalLinks": [
+        {
+          "url": "https://www.paypal.com/donate?campaign_id=5MYZAE9BRQXQ2",
+          "text": ""
+        },
+        {
+          "url": "https://bgp-bible-games-for-kids.pages.dev/",
+          "text": "Play online"
+        },
+        {
+          "url": "https://www.google.com/policies/technologies/cookies/",
+          "text": "Cookie Policy"
+        }
+      ],
+      "images": 12,
+      "imagesWithoutAlt": 12,
+      "words": 277
+    },
+    {
+      "path": "/youth-group-games",
+      "status": 200,
+      "title": "Bible Games - Youth Group Games",
+      "metaDescription": null,
+      "ogDescription": "Christian Games for Youth Groups We create Christian Bible games that are ideal for youth group activities and youth ministry sessions. While our games are single-player experiences, they can be played individually or used in group discussions, making them perfect for learning, reflection, and",
+      "canonical": null,
+      "headings": [
+        "H1: Youth Group Games",
+        "H2: | Christian Games for Teens & Youth Ministry |",
+        "H3: Interactive Bible-based video games designed for youth groups, church youth ministry, and teen Bible learning.",
+        "H2: Christian Games for Youth Groups",
+        "H2: FEATURED GAMES"
+      ],
+      "internalLinks": [
+        "/christian-games-church-games",
+        "/bible-games-for-kids",
+        "/youth-group-games",
+        "/bible-games-for-adults",
+        "/sunday-school-games",
+        "/shop",
+        "/",
+        "/bible-unlocked",
+        "/the-lost-sheep",
+        "/didactic-jesus"
+      ],
+      "externalLinks": [
+        {
+          "url": "https://www.paypal.com/donate?campaign_id=5MYZAE9BRQXQ2",
+          "text": ""
+        },
+        {
+          "url": "https://store.steampowered.com/app/4244150/True_Christ/",
+          "text": ""
+        },
+        {
+          "url": "https://store.steampowered.com/app/2298350/The_Lost_Sheep/",
+          "text": "Add to your Steam wishlist"
+        },
+        {
+          "url": "https://www.google.com/policies/technologies/cookies/",
+          "text": "Cookie Policy"
+        }
+      ],
+      "images": 8,
+      "imagesWithoutAlt": 8,
+      "words": 291
+    },
+    {
+      "path": "/bible-games-for-adults",
+      "status": 200,
+      "title": "Bible Games - Bible Games for Adults",
+      "metaDescription": null,
+      "ogDescription": "Christian Games for Adults Many Christian games focus on children, but adults can also explore Scripture through interactive experiences. Our Bible games for adults combine storytelling, exploration, and biblical inspiration to create meaningful gaming experiences that encourage reflection,",
+      "canonical": null,
+      "headings": [
+        "H1: Bible Games for Adults",
+        "H2: | Christian Video Games for Faith & Reflection |",
+        "H3: Interactive Bible-based video games designed for adults seeking meaningful stories, biblical themes, and engaging gameplay.",
+        "H2: Christian Games for Adults",
+        "H3: FEATURED GAMES",
+        "H2: Why Adults Enjoy Bible Games",
+        "H2: Christian Video Games Inspired by Scripture"
+      ],
+      "internalLinks": [
+        "/christian-games-church-games",
+        "/bible-games-for-kids",
+        "/youth-group-games",
+        "/bible-games-for-adults",
+        "/sunday-school-games",
+        "/shop",
+        "/",
+        "/bible-unlocked",
+        "/the-lost-sheep",
+        "/didactic-jesus"
+      ],
+      "externalLinks": [
+        {
+          "url": "https://www.paypal.com/donate?campaign_id=5MYZAE9BRQXQ2",
+          "text": ""
+        },
+        {
+          "url": "https://store.steampowered.com/app/4244150/True_Christ/",
+          "text": ""
+        },
+        {
+          "url": "https://store.steampowered.com/app/2298350/The_Lost_Sheep/",
+          "text": "Add to your Steam wishlist"
+        },
+        {
+          "url": "https://www.google.com/policies/technologies/cookies/",
+          "text": "Cookie Policy"
+        }
+      ],
+      "images": 8,
+      "imagesWithoutAlt": 8,
+      "words": 303
+    },
+    {
+      "path": "/sunday-school-games",
+      "status": 200,
+      "title": "Bible Games - Sunday School Games",
+      "metaDescription": null,
+      "ogDescription": "Bible Games for Sunday School Sunday School is one of the most important spaces for teaching the Bible to children and young learners. Our Christian Bible games are designed to support Sunday School teachers and ministries by offering interactive experiences that help bring Scripture to life in a",
+      "canonical": null,
+      "headings": [
+        "H1: Sunday School Games",
+        "H2: | Bible Games for Church Classes & Kids Ministry |",
+        "H3: Interactive Bible-based video games designed for Sunday School lessons, church education, and Christian learning environments.",
+        "H2: Bible Games for Sunday School",
+        "H3: FEATURED GAMES",
+        "H2: How to Use Bible Games in Sunday School",
+        "H2: Learn the Bible Through Games"
+      ],
+      "internalLinks": [
+        "/christian-games-church-games",
+        "/bible-games-for-kids",
+        "/youth-group-games",
+        "/bible-games-for-adults",
+        "/sunday-school-games",
+        "/shop",
+        "/",
+        "/bible-unlocked",
+        "/the-lost-sheep",
+        "/didactic-jesus"
+      ],
+      "externalLinks": [
+        {
+          "url": "https://www.paypal.com/donate?campaign_id=5MYZAE9BRQXQ2",
+          "text": ""
+        },
+        {
+          "url": "https://store.steampowered.com/app/4244150/True_Christ/",
+          "text": ""
+        },
+        {
+          "url": "https://store.steampowered.com/app/2298350/The_Lost_Sheep/",
+          "text": "Add to your Steam wishlist"
+        },
+        {
+          "url": "https://www.google.com/policies/technologies/cookies/",
+          "text": "Cookie Policy"
+        }
+      ],
+      "images": 8,
+      "imagesWithoutAlt": 8,
+      "words": 300
+    },
+    {
+      "path": "/shop",
+      "status": 200,
+      "title": "Bible Games - Shop",
+      "metaDescription": null,
+      "ogDescription": "All Christian Bible Games",
+      "canonical": null,
+      "headings": [
+        "H1: Bible Games Store",
+        "H2: | Christian Video Games & Downloads |",
+        "H3: Download and explore Christian Bible-based video games for Windows, Android, and iOS.",
+        "H2: All Christian Bible Games",
+        "H3: True Christ",
+        "H3: Bible Unlocked",
+        "H3: The Lost Sheep",
+        "H3: Didactic Jesus",
+        "H2: Christian Video Games to Download"
+      ],
+      "internalLinks": [
+        "/christian-games-church-games",
+        "/bible-games-for-kids",
+        "/youth-group-games",
+        "/bible-games-for-adults",
+        "/sunday-school-games",
+        "/shop",
+        "/church-christian-game-development",
+        "/",
+        "/true-christ",
+        "/bible-unlocked",
+        "/the-lost-sheep",
+        "/didactic-jesus"
+      ],
+      "externalLinks": [
+        {
+          "url": "https://www.tiktok.com/@biblegamesproject",
+          "text": ""
+        },
+        {
+          "url": "https://www.instagram.com/biblegamesproject/",
+          "text": ""
+        },
+        {
+          "url": "https://www.youtube.com/channel/UC94lXC7vzvH2PCBMNqEPITg",
+          "text": ""
+        },
+        {
+          "url": "https://www.patreon.com/c/biblegamesproject/membership",
+          "text": ""
+        },
+        {
+          "url": "https://www.google.com/policies/technologies/cookies/",
+          "text": "Cookie Policy"
+        }
+      ],
+      "images": 11,
+      "imagesWithoutAlt": 7,
+      "words": 262
+    },
+    {
+      "path": "/church-christian-game-development",
+      "status": 200,
+      "title": "Bible Games - Church Christian Game Development",
+      "metaDescription": null,
+      "ogDescription": "Have an idea for a Christian game? From Bible stories and saints to educational games and interactive experiences, we turn your idea into a playable game. Do you have a Bible story, saint, ministry, educational project or Christian message that you would like to turn into a video game? We can help",
+      "canonical": null,
+      "headings": [
+        "H2: Custom Christian Game Development",
+        "H2: Have an idea for a Christian game?",
+        "H2: Pack 1 — $150",
+        "H2: Pack 2 — $300",
+        "H2: Pack 3 — $1,500",
+        "H3: How does it work?",
+        "H3: What kind of games can we create?",
+        "H3: Who is this for?"
+      ],
+      "internalLinks": [
+        "/christian-games-church-games",
+        "/bible-games-for-kids",
+        "/youth-group-games",
+        "/bible-games-for-adults",
+        "/sunday-school-games",
+        "/shop",
+        "/"
+      ],
+      "externalLinks": [
+        {
+          "url": "https://www.paypal.com/ncp/payment/J9S7TR82R5H9S",
+          "text": ""
+        },
+        {
+          "url": "https://www.paypal.com/ncp/payment/GDWBYCB9HNYLG",
+          "text": ""
+        },
+        {
+          "url": "https://www.paypal.com/ncp/payment/QDKL4U9HMN9X6",
+          "text": ""
+        },
+        {
+          "url": "https://www.google.com/policies/technologies/cookies/",
+          "text": "Cookie Policy"
+        }
+      ],
+      "images": 5,
+      "imagesWithoutAlt": 5,
+      "words": 517
+    },
+    {
+      "path": "/didactic-jesus",
+      "status": 200,
+      "title": "Bible Games - Didactic Jesus",
+      "metaDescription": null,
+      "ogDescription": "About Didactic Jesus Didactic Jesus is a Christian video game designed to help players explore the life and teachings of Jesus through interactive storytelling. The game focuses on key moments, lessons, and biblical themes, offering a meaningful way to engage with Scripture through gameplay. It's",
+      "canonical": null,
+      "headings": [
+        "H1: Didactic Jesus",
+        "H2: | Christian Bible Video Game About the Life and Teachings of Jesus |",
+        "H3: An interactive Christian Bible game that explores the life, teachings, and message of Jesus through story-driven gameplay.",
+        "H3: About Didactic Jesus",
+        "H3: Christian Bible Game About Jesus"
+      ],
+      "internalLinks": [
+        "/christian-games-church-games",
+        "/bible-games-for-kids",
+        "/youth-group-games",
+        "/bible-games-for-adults",
+        "/sunday-school-games",
+        "/shop",
+        "/"
+      ],
+      "externalLinks": [
+        {
+          "url": "https://store.steampowered.com/app/2138140/Didactic_Jesus_Game/",
+          "text": "Download for Windows & Mac"
+        },
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.biblegamesproject.pro&pcampaignid=web_share",
+          "text": "Download for Android"
+        },
+        {
+          "url": "https://apps.apple.com/es/app/didactic-jesus-game-bible/id6740145520",
+          "text": "Download for iOS (iphone, ipad)"
+        },
+        {
+          "url": "https://www.google.com/policies/technologies/cookies/",
+          "text": "Cookie Policy"
+        }
+      ],
+      "images": 5,
+      "imagesWithoutAlt": 5,
+      "words": 323
+    },
+    {
+      "path": "/the-lost-sheep",
+      "status": 200,
+      "title": "Bible Games - The Lost Sheep",
+      "metaDescription": null,
+      "ogDescription": "About The Lost Sheep The Lost Sheep is a Christian Bible-based video game inspired by the biblical parable of the lost sheep. It is a story-driven adventure that helps players explore themes of guidance, faith, protection, and spiritual growth through interactive gameplay. It's a Christian video",
+      "canonical": null,
+      "headings": [
+        "H1: The Lost Sheep",
+        "H2: | Christian Bible Video Game About Faith & Guidance |",
+        "H3: An interactive Christian adventure game inspired by the parable of the lost sheep, designed for kids, families, and church learning.",
+        "H2: About The Lost Sheep",
+        "H3: A Bible Story in Game Form",
+        "H3: Key Features",
+        "H3: Who Is The Lost Sheep For?",
+        "H2: Christian Bible Adventure Game"
+      ],
+      "internalLinks": [
+        "/christian-games-church-games",
+        "/bible-games-for-kids",
+        "/youth-group-games",
+        "/bible-games-for-adults",
+        "/sunday-school-games",
+        "/shop",
+        "/"
+      ],
+      "externalLinks": [
+        {
+          "url": "https://store.steampowered.com/app/2298350/The_Lost_Sheep/",
+          "text": "Download for Windows & Mac"
+        },
+        {
+          "url": "https://apps.apple.com/es/app/the-lost-sheep-bible-game/id6740145333?platform=iphone",
+          "text": "Download for iOS (iPhone, iPad)"
+        },
+        {
+          "url": "https://www.google.com/policies/technologies/cookies/",
+          "text": "Cookie Policy"
+        }
+      ],
+      "images": 5,
+      "imagesWithoutAlt": 5,
+      "words": 339
+    },
+    {
+      "path": "/bible-unlocked",
+      "status": 200,
+      "title": "Bible Games - Bible Unlocked",
+      "metaDescription": null,
+      "ogDescription": "About Bible Unlocked Bible Unlocked is a Christian video game designed to bring the Bible to life through interactive exploration and storytelling. Players can engage with biblical themes in a modern way, discovering Scripture through gameplay, puzzles, and immersive environments. Bible Unlocked",
+      "canonical": null,
+      "headings": [
+        "H1: Bible Unlocked",
+        "H2: | Christian Bible Video Game |",
+        "H3: An interactive Christian Bible game that lets you explore Scripture through gameplay, discovery, and story-driven experiences.",
+        "H3: About Bible Unlocked"
+      ],
+      "internalLinks": [
+        "/christian-games-church-games",
+        "/bible-games-for-kids",
+        "/youth-group-games",
+        "/bible-games-for-adults",
+        "/sunday-school-games",
+        "/shop",
+        "/"
+      ],
+      "externalLinks": [
+        {
+          "url": "https://store.steampowered.com/app/4244150/True_Christ/",
+          "text": ""
+        },
+        {
+          "url": "https://www.biblegamesproject.com/bible-unlocked",
+          "text": "Add to your Steam wishlist"
+        },
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.biblegames.eden&pcampaignid=web_share",
+          "text": "Play on Android"
+        },
+        {
+          "url": "https://apps.apple.com/es/app/bible-unlocked-100-historias/id6775889176?l=ca",
+          "text": "Play on iOS"
+        },
+        {
+          "url": "https://www.google.com/policies/technologies/cookies/",
+          "text": "Cookie Policy"
+        }
+      ],
+      "images": 6,
+      "imagesWithoutAlt": 6,
+      "words": 360
+    },
+    {
+      "path": "/bible-trivia-run",
+      "status": 200,
+      "title": "Bible Games - Bible Trivia Run",
+      "metaDescription": null,
+      "ogDescription": "About Bible Trivia Run Bible Trivia Run is a fast-paced Christian Bible trivia game inspired by the Bible and the life and teachings of Jesus. Test your Bible knowledge, answer questions, dodge obstacles, and run through challenging levels in this exciting Bible quiz game. Challenge yourself with",
+      "canonical": null,
+      "headings": [
+        "H2: Bible Trivia Run",
+        "H2: About Bible Trivia Run",
+        "H3: A Christian Bible Trivia Game",
+        "H3: Key Features",
+        "H3: Who Is Bible Trivia Run for?",
+        "H3: Church Games Inspired by Scripture"
+      ],
+      "internalLinks": [
+        "/christian-games-church-games",
+        "/bible-games-for-kids",
+        "/youth-group-games",
+        "/bible-games-for-adults",
+        "/sunday-school-games",
+        "/shop",
+        "/"
+      ],
+      "externalLinks": [
+        {
+          "url": "https://store.steampowered.com/app/2298350/The_Lost_Sheep/",
+          "text": "Coming soon on Steam"
+        },
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.biblegames.acent&pcampaignid=web_share",
+          "text": "Play on Android"
+        },
+        {
+          "url": "https://apps.apple.com/us/app/bible-trivia-run-quiz-game/id6781288598",
+          "text": "Play on iOS"
+        },
+        {
+          "url": "https://www.google.com/policies/technologies/cookies/",
+          "text": "Cookie Policy"
+        }
+      ],
+      "images": 5,
+      "imagesWithoutAlt": 5,
+      "words": 352
+    },
+    {
+      "path": "/true-christ",
+      "status": 200,
+      "title": "Bible Games - True Christ",
+      "metaDescription": null,
+      "ogDescription": "About True Christ True Christ is a Christian video game inspired by the life and teachings of Jesus. It combines interactive storytelling and survival-style gameplay elements to create a unique experience that explores both the human and divine aspects of Christ. Is a Bible-based video game that",
+      "canonical": null,
+      "headings": [
+        "H2: True Christ",
+        "H2: | Christian Video Game About the Life of Jesus |",
+        "H3: An interactive Bible-based video game exploring the humanity and divinity of Jesus through story-driven gameplay.",
+        "H2: About True Christ",
+        "H3: A Christian Game About Jesus",
+        "H3: Key Features",
+        "H3: Who Is True Christ For?",
+        "H3: Christian Games Inspired by Scripture"
+      ],
+      "internalLinks": [
+        "/christian-games-church-games",
+        "/bible-games-for-kids",
+        "/youth-group-games",
+        "/bible-games-for-adults",
+        "/sunday-school-games",
+        "/shop",
+        "/"
+      ],
+      "externalLinks": [
+        {
+          "url": "https://store.steampowered.com/app/4244150/True_Christ/",
+          "text": "Coming soon on iOS"
+        },
+        {
+          "url": "https://store.steampowered.com/app/2298350/The_Lost_Sheep/",
+          "text": "Add to your Steam wishlist"
+        },
+        {
+          "url": "https://www.google.com/policies/technologies/cookies/",
+          "text": "Cookie Policy"
+        }
+      ],
+      "images": 7,
+      "imagesWithoutAlt": 7,
+      "words": 342
+    }
+  ]
+}
