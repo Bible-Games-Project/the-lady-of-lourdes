@@ -3861,16 +3861,10 @@ Verified live via Playwright: the ground renders across the whole map with the n
 look, no seam against the background-color strip at any zoom level, confirmed both at a normal view
 and fully zoomed out to see the entire map at once.
 
-### Website and donation page: no longer managed here
+### Website and donation page: moved out of this repo
 
-The maintainer moved the biblegamesproject.com website and the supporter
-(donation) page to their own BGP app (repo
-`Bible-Games-Project/biblegamesproject-website`). This repo no longer manages
-them: do not edit, extend or "fix" `public/donate/`, `public/website-handoff/`,
-`docs/website-migration/` or `tools/donate-stats/`, and point requests about the
+A supporter (donation) page and a handoff for the biblegamesproject.com website
+lived here temporarily. They now belong to their own BGP app (repo
+`Bible-Games-Project/biblegamesproject-website`) and were deleted from this repo
+at the maintainer's request. Don't recreate them here; point requests about the
 website or donations to that project.
-
-Those folders stay only because the new project copies them from this repo's
-preview (`/donate/`, `/website-handoff/`). Delete them only when the maintainer
-confirms the website project no longer needs them. They are not part of the
-game, and nothing in the game's code or build depends on them.
