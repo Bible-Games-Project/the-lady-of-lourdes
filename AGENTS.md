@@ -3861,27 +3861,16 @@ Verified live via Playwright: the ground renders across the whole map with the n
 look, no seam against the background-color strip at any zoom level, confirmed both at a normal view
 and fully zoomed out to see the entire map at once.
 
-### Donation landing page (`public/donate/`)
+### Website and donation page: no longer managed here
 
-- `public/donate/` is a standalone static donation page for Bible Games
-  Project, unrelated to the game. The maintainer asked for it to live here
-  temporarily so it can be previewed at `/donate/`; it is meant to move to its
-  own project/custom domain later. Vite copies `public/` verbatim into `dist/`
-  — keep the page plain HTML/CSS with relative paths, and don't wire it into
-  the game's code or build.
-- Donations use the PayPal JS SDK client-side only (no server, by the
-  maintainer's choice). PayPal settings live in `public/donate/config.js`;
-  see `public/donate/README.md` before touching the payment flow.
-- Games and community statistics are data files (`public/donate/data/`).
-  The maintainer requires real game artwork only (no generated screenshots),
-  no placeholder wording on the page, and real statistics only (null until
-  verified, never estimates) — see `public/donate/STATS.md`. Keep the stat
-  names and descriptions exactly as the maintainer wrote them: "Players
-  reached", "Supporters", "Community contributions" (never "downloads").
-- `tools/donate-stats/` is the daily stats job (PayPal, Google Play, App Store
-  Connect, Steamworks). Untested against real accounts. Its GitHub workflow is
-  kept as an inactive template (`daily-stats.workflow.yml`), not in
-  `.github/workflows/`: activating it needs the maintainer's secrets, and the
-  Build chat may not be able to push workflow files.
-- Store pages can't be fetched from the build sandbox (proxy 403), so real
-  game artwork has to come from the maintainer as attachments.
+The maintainer moved the biblegamesproject.com website and the supporter
+(donation) page to their own BGP app (repo
+`Bible-Games-Project/biblegamesproject-website`). This repo no longer manages
+them: do not edit, extend or "fix" `public/donate/`, `public/website-handoff/`,
+`docs/website-migration/` or `tools/donate-stats/`, and point requests about the
+website or donations to that project.
+
+Those folders stay only because the new project copies them from this repo's
+preview (`/donate/`, `/website-handoff/`). Delete them only when the maintainer
+confirms the website project no longer needs them. They are not part of the
+game, and nothing in the game's code or build depends on them.
